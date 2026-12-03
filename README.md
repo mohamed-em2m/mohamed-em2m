@@ -1,18 +1,21 @@
 <a name="top"></a>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:0A3D2E,100:0F5132&height=120&section=header&text=Mohamed%20Emam&fontSize=42&fontColor=4ADE80&fontAlignY=65&desc=AI%20Engineer%20%7C%20Cairo%2C%20Egypt&descAlignY=85&descSize=16&descColor=6EE7B7"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:0A3D2E,100:0F5132&height=130&section=header&text=Mohamed%20Emam&fontSize=42&fontColor=4ADE80&fontAlignY=60&desc=AI%20Engineer%20%7C%20Multi-Agent%20Systems%20%26%20Production%20LLMs&descAlignY=82&descSize=15&descColor=6EE7B7"/>
 </p>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohamed-em2m&style=flat-square&color=0f5132&label=Profile+Views"/>
+  <img src="https://komarev.com/ghpvc/?username=mohamed-em2m&style=flat-square&color=0f5132&labelColor=0d1b2a&label=Profile+Views"/>
   &nbsp;
   <img src="https://img.shields.io/github/followers/mohamed-em2m?style=flat-square&color=0a3d2e&labelColor=0d1b2a&label=Followers"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Location-Cairo%2C%20Egypt-0a3d2e?style=flat-square&labelColor=0d1b2a"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3500&pause=1200&color=4ADE80&center=true&vCenter=true&width=620&height=35&lines=Building+AI+That+Solves+Real+Problems.;Multi-Agent+Systems+%7C+LLM+Pipelines+%7C+RAG;From+Cairo+to+Production-Ready+AI." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3500&pause=1200&color=4ADE80&center=true&vCenter=true&width=640&height=35&lines=Building+AI+That+Solves+Real+Problems.;Multi-Agent+Systems+%7C+LLM+Pipelines+%7C+GraphRAG;Low-Latency+Inference+%26+Production+AI+Engineering." alt="Typing SVG" />
 </div>
 
 <br/>
@@ -37,46 +40,53 @@
 </div>
 
 <br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px"></picture> Who Am I?
+<p align="center">
+  <a href="#-who-am-i">About</a> &nbsp;•&nbsp;
+  <a href="#-technical-arsenal">Tech Stack</a> &nbsp;•&nbsp;
+  <a href="#-what-ive-built">Projects</a> &nbsp;•&nbsp;
+  <a href="#-open-source-contributions">Open Source</a> &nbsp;•&nbsp;
+  <a href="#-certifications">Certifications</a> &nbsp;•&nbsp;
+  <a href="#-github-stats">Stats</a> &nbsp;•&nbsp;
+  <a href="#-lets-talk">Contact</a>
+</p>
 
-<picture>
-  <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="220px">
-</picture>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1B2A,50:4ADE80,100:0D1B2A&height=2" width="100%"/>
+</p>
 
-AI Engineer with strong expertise in machine learning, deep learning, NLP, and computer vision. Experienced in designing and deploying production-ready AI solutions including chatbots, recommendation engines, and real-time detection systems. Skilled in full-stack development (MERN) and proficient in Python, C++, and JavaScript. Hands-on experience with cloud deployment (GCP, Azure) and MLOps practices. Passionate about applying AI to solve real-world problems and staying at the forefront of emerging AI technologies.
+## 👨‍💻 Who Am I?
 
-- 🎓 B.Sc. in `Computer Science & AI` — Banha University
-- 💼 Currently work at COA Holding company
-- 🧠 Always `learning new things` & pushing boundaries
-- 🤖 Passionate about `Smart systems`, `AI`, `LLMs`, `Agents`, and `real-world AI systems`
+AI Engineer specializing in **multi-agent architectures, RAG / Knowledge Graph pipelines, and low-latency LLM serving**. I design end-to-end systems that bridge high-performance backend engineering (**Python, C++, FastAPI**) with scalable cloud infrastructure (**GCP, Azure, Docker**) — taking AI from prototype to reliable, measurable production.
 
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+- 💼 **AI Engineer** at **COA Holding**
+- 🎓 **B.Sc. in Computer Science & AI** — Banha University
+- ⚡ **Core Focus:** Agentic workflows, real-time voice/vision AI, high-throughput inference (`vLLM`, `SGLang`), and MLOps
+- 🛠️ **Full-Stack Capable:** Comfortable shipping complete products across MERN, WebSockets, and cloud-native deployments
 
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1B2A,50:4ADE80,100:0D1B2A&height=2" width="100%"/>
+</p>
 
 ## 🧠 Technical Arsenal
 
 <div align="center">
 
-### 🤖 LLM & Agentic AI
+### 🤖 LLM, Inference & Agentic AI
 
 <p>
-  <img src="https://img.shields.io/badge/LangChain-0d1b2a?style=for-the-badge&logo=chainlink&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/LangGraph-0d1b2a?style=for-the-badge&logo=chainlink&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/LangChain-0d1b2a?style=for-the-badge&logo=langchain&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/LangGraph-0d1b2a?style=for-the-badge&logo=langgraph&logoColor=4ADE80"/>
   <img src="https://img.shields.io/badge/OpenAI-0d1b2a?style=for-the-badge&logo=openai&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/Gemini-0d1b2a?style=for-the-badge&logo=google&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/Anthropic%20Claude-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/LLaMA-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/Anthropic_Claude-0d1b2a?style=for-the-badge&logo=anthropic&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/Gemini-0d1b2a?style=for-the-badge&logo=googlegemini&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/LLaMA-0d1b2a?style=for-the-badge&logo=meta&logoColor=4ADE80"/>
   <img src="https://img.shields.io/badge/vLLM-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
   <img src="https://img.shields.io/badge/SGLang-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
   <img src="https://img.shields.io/badge/llama.cpp-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/RAG_Pipelines-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/Knowledge_Graph_RAG-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/RAG_&_GraphRAG-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
   <img src="https://img.shields.io/badge/Prompt_Engineering-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/N8N-0d1b2a?style=for-the-badge&logo=n8n&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/n8n-0d1b2a?style=for-the-badge&logo=n8n&logoColor=4ADE80"/>
 </p>
 
 ### ⚙️ Core Stack
@@ -84,8 +94,12 @@ AI Engineer with strong expertise in machine learning, deep learning, NLP, and c
 <table>
 <tr>
 <td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="45" height="45"/>
+  <img src="https://skillicons.dev/icons?i=python" width="45" height="45"/>
   <br><sub><b>Python</b></sub>
+</td>
+<td align="center" width="90">
+  <img src="https://skillicons.dev/icons?i=cpp" width="45" height="45"/>
+  <br><sub><b>C++</b></sub>
 </td>
 <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=pytorch" width="45" height="45"/>
@@ -111,12 +125,12 @@ AI Engineer with strong expertise in machine learning, deep learning, NLP, and c
   <img src="https://skillicons.dev/icons?i=nodejs" width="45" height="45"/>
   <br><sub><b>Node.js</b></sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=docker" width="45" height="45"/>
   <br><sub><b>Docker</b></sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="90">
   <img src="https://skillicons.dev/icons?i=gcp" width="45" height="45"/>
   <br><sub><b>GCP</b></sub>
@@ -145,95 +159,123 @@ AI Engineer with strong expertise in machine learning, deep learning, NLP, and c
   <img src="https://skillicons.dev/icons?i=git" width="45" height="45"/>
   <br><sub><b>Git</b></sub>
 </td>
-<td align="center" width="90">
-  <img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="45" height="45"/>
-  <br><sub><b>C++</b></sub>
-</td>
 </tr>
 </table>
 
-### 🌐 Other Technologies
+### 🌐 Acceleration, Data & Protocols
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-0d1b2a?style=for-the-badge&logo=javascript&logoColor=4ADE80"/>
   <img src="https://img.shields.io/badge/ONNX-0d1b2a?style=for-the-badge&logo=onnx&logoColor=4ADE80"/>
   <img src="https://img.shields.io/badge/TensorRT-0d1b2a?style=for-the-badge&logo=nvidia&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/WebSocket-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/Bash-0d1b2a?style=for-the-badge&logo=gnu-bash&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/MATLAB-0d1b2a?style=for-the-badge&logo=mathworks&logoColor=4ADE80"/>
-  <img src="https://img.shields.io/badge/BigQuery-0d1b2a?style=for-the-badge&logo=google-cloud&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/WebSocket-0d1b2a?style=for-the-badge&logo=socketdotio&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/Bash-0d1b2a?style=for-the-badge&logo=gnubash&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/BigQuery-0d1b2a?style=for-the-badge&logo=googlebigquery&logoColor=4ADE80"/>
   <img src="https://img.shields.io/badge/Firestore-0d1b2a?style=for-the-badge&logo=firebase&logoColor=4ADE80"/>
+  <img src="https://img.shields.io/badge/MATLAB-0d1b2a?style=for-the-badge&logoColor=4ADE80"/>
 </p>
 
 </div>
 
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1B2A,50:4ADE80,100:0D1B2A&height=2" width="100%"/>
+</p>
 
 ## 🚀 What I've Built
 
-> *Production systems, not just experiments.*
+> *Production systems engineered for speed, reliability, and measurable impact.*
 
-<br/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**🌍 Maika — AI Travel Assistant** &nbsp;`LangGraph` `RAG` `FastAPI` `GCP` `Azure`
-> Personalized flight, hotel & destination recommendations with image-based location search. Multi-agent architecture hitting **10s average response time**, with a Rust-powered web search tool that processes results in **3 seconds**.
+### 🌍 Maika — AI Travel Assistant
+`LangGraph` `RAG` `FastAPI` `Rust` `GCP` `Azure`
+- Personalized flight, hotel & destination recommendations with image-based location search.
+- Multi-agent architecture averaging **10s response time**, paired with a Rust-powered web search tool resolving results in **3 seconds**.
 
----
+</td>
+<td width="50%" valign="top">
 
-**🏠 Deeb Realties — Cross-Platform AI Chatbot** &nbsp;`LangGraph` `Odoo` `GCP` `Facebook API`
-> Deployed across WhatsApp, Instagram & Facebook Messenger with automated booking, complaint management, and full Odoo CRM integration. **99.9% uptime** on GCP.
+### 🏠 Deeb Realties — Omnichannel AI Agent
+`LangGraph` `Odoo` `GCP` `Meta Graph API`
+- Deployed across WhatsApp, Instagram & Facebook Messenger with automated booking, complaint triage, and full Odoo CRM sync.
+- Engineered for high availability with **99.9% uptime** on GCP.
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**📢 Facebook Ads Optimization Agent** &nbsp;`LLM Agents` `GCP`
-> Autonomous agent monitoring ad campaigns, adjusting budgets dynamically, and applying stop/continue logic based on predefined KPIs — **eliminating manual intervention entirely**.
+### 🎙️ Real-Time Voice Agent with Avatar
+`Gemini Live API` `WebSocket` `Google ADK`
+- Voice-driven conversational agent driving a synchronized avatar rendered at **25 fps**.
+- Optimized bidirectional WebSocket audio streaming to achieve **sub-2s** voice-to-animation latency.
 
----
+</td>
+<td width="50%" valign="top">
 
-**🎙️ Real-Time Voice Agent with Avatar** &nbsp;`Gemini Live API` `WebSocket` `Google ADK`
-> Voice-driven conversational agent with synchronized avatar rendered at **25 fps**, achieving **sub-2 second** voice-to-animation latency via optimized WebSocket audio streaming.
+### 🔍 Real-Time AI Search Engine
+`C++` `gumbo` `libcurl` `Google Search API`
+- End-to-end RAG pipeline backed by a high-concurrency C++ web scraper.
+- Fetches, parses, and synthesizes answers from **20+ websites in under 4 seconds** — far outperforming Python equivalents.
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**🤝 Cooperative Multi-Agent System** &nbsp;`vLLM` `LangChain` `Docker` `GCP` `Azure`
-> Feedback-loop architecture supporting GPT, Claude, Gemini and self-hosted local models. Extended with vision capabilities and live voice calling.
+### 🤝 Cooperative Multi-Agent System
+`vLLM` `LangChain` `Docker` `GCP` `Azure`
+- Feedback-loop orchestration supporting GPT, Claude, Gemini, and self-hosted open-weights models.
+- Extended with multimodal vision understanding and live voice calling capabilities.
 
----
+</td>
+<td width="50%" valign="top">
 
-**📝 Automatic Grading System** &nbsp;`LLM` `Vision LLM` `RAG` `FastAPI`
-> LLM-powered grader achieving **94% accuracy on English** and **86% on Arabic** datasets — cutting manual grading time by **80%**.
+### 📝 Automatic Grading System
+`LLM` `Vision LLM` `RAG` `FastAPI`
+- Automated rubric-aware grader supporting both text and handwritten/visual submissions.
+- Achieved **94% accuracy on English** and **86% on Arabic** datasets — reducing manual grading time by **80%**.
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**🔍 Real-Time AI Search Engine** &nbsp;`C++` `gumbo` `curl` `Google Search API`
-> End-to-end RAG pipeline with a high-concurrency C++ scraper. Processes **20+ websites** and synthesizes answers in **under 4 seconds** — significantly faster than Python equivalents.
+### 📢 Facebook Ads Optimization Agent
+`LLM Agents` `Meta Ads API` `GCP`
+- Autonomous campaign monitor that dynamically adjusts budgets and triggers stop/continue decisions against KPIs.
+- **Eliminated manual ad-ops intervention** across active campaigns.
 
----
+</td>
+<td width="50%" valign="top">
 
-**📊 CSV Report Builder** &nbsp;`LLM` `LangChain` `FastAPI`
-> Natural language interface for CSV analysis — ask a question, get a full visual report with automated insight generation.
+### 📊 CSV Report Builder
+`LLM` `LangChain` `FastAPI`
+- Natural language interface for structured tabular analytics.
+- Turns plain-English questions into automated insight narratives and visual reports.
 
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</td>
+</tr>
+</table>
 
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1B2A,50:4ADE80,100:0D1B2A&height=2" width="100%"/>
+</p>
 
 ## 🌐 Open Source Contributions
 
-| 📦 Repository | 🔧 What I Did |
+| 📦 Repository | 🔧 Contribution Highlights |
 |---|---|
-| ⚽ **Tryolabs — Soccer Analytics** | Extended YOLOv5/v8 support with dynamic label mapping, configurable team palettes & video params |
-| 🤖 **Mistral-Common** | Standardized API responses, added streaming support, migrated to `httpx` for async |
-| 🧠 **MemoryOs** | Fixed env variable bug preventing dynamic model assignment across utility functions |
-| 📄 **PageIndex** | Added Docling support, Pydantic JSON validation & configurable LLM API |
+| ⚽ **Tryolabs — Soccer Analytics** | Extended YOLOv5/v8 support with dynamic label mapping, configurable team color palettes & video parameters |
+| 🤖 **Mistral-Common** | Standardized API responses, added streaming support, and migrated networking to async `httpx` |
+| 🧠 **MemoryOS** | Resolved an environment variable bug blocking dynamic model assignment across utility functions |
+| 📄 **PageIndex** | Integrated Docling document parsing, Pydantic JSON validation & configurable LLM API endpoints |
 
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1B2A,50:4ADE80,100:0D1B2A&height=2" width="100%"/>
+</p>
 
 ## 🎓 Certifications
 
@@ -245,10 +287,9 @@ AI Engineer with strong expertise in machine learning, deep learning, NLP, and c
   <img src="https://img.shields.io/badge/React_Developer-DEPI_MCIT-0d1b2a?style=for-the-badge&logo=react&logoColor=4ADE80"/>
 </div>
 
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1B2A,50:4ADE80,100:0D1B2A&height=2" width="100%"/>
+</p>
 
 ## 📊 GitHub Stats
 
@@ -269,21 +310,26 @@ AI Engineer with strong expertise in machine learning, deep learning, NLP, and c
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamed-em2m&bg_color=0d1b2a&color=4ADE80&line=0a3d2e&point=6EE7B7&area=true&hide_border=true" width="95%"/>
 </div>
 
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1B2A,50:4ADE80,100:0D1B2A&height=2" width="100%"/>
+</p>
 
 ## 📬 Let's Talk
 
 <p align="center">
-  I'm always open to discussing <strong>AI projects, research collaborations, or interesting engineering challenges</strong>.<br/>
-  Whether it's a production system or an ambitious idea — let's make it real.
+  Always open to discussing <strong>production AI systems, multi-agent research, or challenging engineering problems</strong>.<br/>
+  Whether it's scaling an existing pipeline or building from zero — let's connect.
 </p>
 
-| 📧 Email | 📍 Location | 🌐 Kaggle |
-|:---:|:---:|:---:|
-| [emam200232@gmail.com](mailto:emam200232@gmail.com) | Cairo, Egypt 🇪🇬 | [kaggle.com/elemam](https://kaggle.com/elemam) |
+<div align="center">
+<table>
+  <tr>
+    <td align="center">📧 <b>Email</b><br/><a href="mailto:emam200232@gmail.com">emam200232@gmail.com</a></td>
+    <td align="center">📍 <b>Location</b><br/>Cairo, Egypt 🇪🇬</td>
+    <td align="center">🌐 <b>Kaggle</b><br/><a href="https://kaggle.com/elemam">kaggle.com/elemam</a></td>
+  </tr>
+</table>
+</div>
 
 <br/>
 
